@@ -18,13 +18,14 @@
 <p align="center">LIMBUS COMPANY, visual novels, photography, otome games, digital art, manga/figure collecting</p>
 
 ### <p align="center">*HATES/DNI*</p>
-<p align="center">T.R.A.S.H., under 16, ai supporters, politics, "good faith" (lesboys, gaybian, etc.), pro/darkshippers, HAZBIN HOTEL/HELLUVA BOSS, DANDY'S WORLD, overly sensitive people</p>
+<p align="center">T.R.A.S.H., under 16, ai supporters, politics, "good faith" (lesboys, gaybian, etc.), pro/darkshippers, HAZBIN HOTEL/HELLUVA BOSS, DANDY'S WORLD, overly sensitive people, do not mention "kinning" to us</p>
 
 <p align="center"> <img width="400" height="130" alt="ed738153eec87125cc3acc441026d9cd" src="https://github.com/user-attachments/assets/d5a7a752-8f9b-46ac-9cf3-ecf57729af87" /></p>
 
-### <p align="center">*PONYTOWN INFO*</p>
-<p align="center">DO NOT CUDDLE/HIDE.</p>
-<p align="center">Do not stand directly in front of me saying nothing.</p>
-<p align="center">Usually at spawn, or at club</p>
+### <p align="center">*EXTRA*</p>
+<p align="center">[ponytown] DO NOT CUDDLE/HIDE. Do not stand directly in front of me saying nothing. Usually at spawn, or at club.</p>
+<p align="center">[GREGOR] System host. NOT a fictive or "fictionkin." TREAT ME AS SUCH, AND YOU WILL BE BLOCKED.</p>
+<p align="center">[MAKNAE] Sys host 2.</p>
+
 .
 <p align="center">site still wip.</p>
