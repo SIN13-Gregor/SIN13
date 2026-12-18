@@ -24,7 +24,7 @@
 
 ### <p align="center">*EXTRA*</p>
 <p align="center">[ponytown] DO NOT CUDDLE/HIDE. Do not stand directly in front of me saying nothing. Usually at spawn, or at club.</p>
-<p align="center">[GREGOR] NOT a "fictionkin." TREAT ME AS SUCH, AND YOU WILL BE BLOCKED.</p>
+<p align="center">I am NOT a "fictionkin." TREAT ME AS SUCH, AND YOU WILL BE BLOCKED.</p>
 
 .
 <p align="center">site still wip.</p>
